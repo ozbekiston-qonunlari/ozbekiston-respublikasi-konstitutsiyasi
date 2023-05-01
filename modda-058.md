@@ -1,0 +1,5 @@
+## 58-modda.
+
+Xotin-qizlar va erkaklar teng huquqlidirlar.
+
+Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda, shuningdek jamiyat va davlat hayotining boshqa sohalarida teng huquq va imkoniyatlarni taʼminlaydi.

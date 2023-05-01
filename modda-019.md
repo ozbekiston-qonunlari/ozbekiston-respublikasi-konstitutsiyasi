@@ -1,0 +1,7 @@
+## 19-modda.
+
+Oʻzbekiston Respublikasida insonning huquq va erkinliklari xalqaro huquqning umumeʼtirof etilgan normalariga binoan hamda ushbu Konstitutsiyaga muvofiq eʼtirof etiladi va kafolatlanadi. Inson huquq va erkinliklari har kimga tugʻilganidan boshlab tegishli boʻladi.
+
+Oʻzbekiston Respublikasida barcha fuqarolar bir xil huquq va erkinliklarga ega boʻlib, jinsi, irqi, millati, tili, dini, eʼtiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qatʼi nazar, qonun oldida tengdirlar.
+
+Imtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos boʻlishi shart.

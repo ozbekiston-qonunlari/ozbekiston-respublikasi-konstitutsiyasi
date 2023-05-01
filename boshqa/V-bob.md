@@ -1,0 +1,1 @@
+## V bob. · Umumiy qoidalar

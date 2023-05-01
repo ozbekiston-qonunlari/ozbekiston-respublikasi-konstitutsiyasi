@@ -1,0 +1,7 @@
+## 57-modda.
+
+Mehnatga layoqatsiz va yolgʻiz keksalar, nogironligi boʻlgan shaxslar hamda aholining ijtimoiy jihatdan ehtiyojmand boshqa toifalarining huquqlari davlat himoyasidadir.
+
+Davlat aholining ijtimoiy jihatdan ehtiyojmand toifalarining turmush sifatini oshirishga, jamiyat va davlat hayotida toʻlaqonli ishtirok etishi uchun ularga shart-sharoitlar yaratishga hamda ularning asosiy hayotiy ehtiyojlarini mustaqil ravishda taʼminlash imkoniyatlarini kengaytirishga qaratilgan choralarni koʻradi.
+
+Davlat nogironligi boʻlgan shaxslarning ijtimoiy, iqtisodiy va madaniy sohalar obyektlari va xizmatlaridan toʻlaqonli foydalanishi uchun shart-sharoitlar yaratadi, ularning ishga joylashishiga, taʼlim olishiga koʻmaklashadi, ularga zarur boʻlgan axborotni toʻsqinliksiz olish imkoniyatini taʼminlaydi.

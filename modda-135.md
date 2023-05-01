@@ -1,0 +1,7 @@
+## 135-modda.
+
+Oʻzbekiston Respublikasi Sudyalar oliy kengashi sudyalar hamjamiyatining mustaqil organi boʻlib, u sudyalar korpusining shakllantirilishini, sud hokimiyati mustaqilligining konstitutsiyaviy prinsipiga rioya etilishini taʼminlaydi.
+
+Oʻzbekiston Respublikasi Sudyalar oliy kengashi raisi va uning oʻrinbosari Oʻzbekiston Respublikasi Prezidentining taqdimiga binoan Oʻzbekiston Respublikasi Oliy Majlisining Senati tomonidan besh yillik muddatga saylanadi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq Oʻzbekiston Respublikasi Sudyalar oliy kengashining raisi, rais oʻrinbosari etib saylanishi mumkin emas.
+
+Oʻzbekiston Respublikasi Sudyalar oliy kengashini tashkil etish va uning faoliyati tartibi qonun bilan belgilanadi.

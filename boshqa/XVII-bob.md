@@ -1,0 +1,1 @@
+## XVII bob. · Qoraqalpogʻiston Respublikasi

@@ -1,0 +1,3 @@
+## 139-modda.
+
+Oʻzbekiston Respublikasida sud ishlarini yuritish oʻzbek tilida, qoraqalpoq tilida yoki muayyan joydagi koʻpchilik aholi soʻzlashadigan tilda yoxud qonunga muvofiq boshqa tilda olib boriladi. Sud ishlari olib borilayotgan tilni bilmaydigan sudda qatnashuvchi shaxslarning tarjimon orqali ish materiallari bilan toʻla tanishish va sud ishlarida ishtirok etish huquqi hamda sudda ona tilida soʻzlash huquqi taʼminlanadi.
