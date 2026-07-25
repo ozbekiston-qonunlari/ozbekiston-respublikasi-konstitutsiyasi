@@ -48,7 +48,11 @@ Oʻzbekiston Respublikasining Prezidenti:
 
 23) amnistiya toʻgʻrisidagi hujjatlarni qabul qilish haqida Oʻzbekiston Respublikasi Oliy Majlisining Senatiga taqdimnomalar kiritadi va Oʻzbekiston Respublikasining sudlari tomonidan hukm qilingan shaxslarni afv etadi;
 
-24) Oʻzbekiston Respublikasi Prezidenti huzuridagi Xavfsizlik kengashini tuzadi va unga boshchilik qiladi, oʻz vakolatlari amalga oshirilishini taʼminlash maqsadida Oʻzbekiston Respublikasi Prezidenti Administratsiyasini, shuningdek Oʻzbekiston Respublikasi Prezidenti huzuridagi maslahat-kengash organlarini va boshqa organlarni shakllantiradi;
+24) Oʻzbekiston Respublikasi Prezidenti huzuridagi Xavfsizlik kengashini tuzadi va unga boshchilik qiladi, shuningdek Oʻzbekiston Respublikasi Prezidenti huzuridagi maslahat-kengash organlarini hamda boshqa organlarni shakllantiradi;
+
+24¹) Oʻzbekiston Respublikasi Prezidenti oʻz vakolatlarini amalga oshirishni tashkiliy, huquqiy, tahliliy jihatdan taʼminlash maqsadida Oʻzbekiston Respublikasi Prezidenti Administratsiyasini shakllantiradi hamda uning Rahbarini tayinlaydi.
+
+Oʻzbekiston Respublikasi Prezidenti Administratsiyasining huquqiy maqomi, asosiy vazifalari, faoliyatini tashkil etish tartibi va vakolatlari qonun bilan belgilanadi;
 
 25) ushbu Konstitutsiya va qonunlarda nazarda tutilgan boshqa vakolatlarni amalga oshiradi.
 

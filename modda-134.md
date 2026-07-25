@@ -1,6 +1,6 @@
 ## 134-modda.
 
-Oʻzbekiston Respublikasi Oliy sudi fuqarolik, jinoiy, iqtisodiy va maʼmuriy sud ishlarini yuritish sohasida sud hokimiyatining oliy organi hisoblanadi.
+Oʻzbekiston Respublikasi Oliy sudi fuqarolik, jinoiy, iqtisodiy va maʼmuriy sud ishlarini yuritish sohasida sud hokimiyatining oliy organi hisoblanadi, bundan maxsus huquqiy rejim oʻrnatishni nazarda tutuvchi Oʻzbekiston Respublikasining Konstitutsiyaviy Qonuni bilan belgilanadigan hollar mustasno.
 
 Oʻzbekiston Respublikasi Oliy sudi tomonidan qabul qilingan hujjatlar qatʼiy hisoblanadi va Oʻzbekiston Respublikasining butun hududida bajarilishi majburiydir.
 
